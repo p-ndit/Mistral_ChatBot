@@ -1,0 +1,22 @@
+# Backend: API & Server
+fastapi
+uvicorn
+pydantic
+python-multipart       # ✅ Required for file uploads in FastAPI
+ 
+# Backend: AI & Vector DB
+langchain
+langchain-mistralai
+langchain-community
+langchain-core
+langchain-text-splitters
+faiss-cpu
+ 
+# Backend: File parsing
+pypdf
+pdfplumber             # ✅ PDF text extraction
+python-docx            # ✅ DOCX text extraction
+ 
+# Backend: Database
+pymongo
+python-dotenv

@@ -1,0 +1,21 @@
+1. In ai model list i got the bottom overflow pixell error and second image is showing that
+2. when i asked the question choosing the solar pro 3 model it sent me blank message 
+check the open router website what gave the log.
+3. and increase the chat message limit 25 arround.
+4. Add the settings page and option in that 3 dot setting page will have the user real detail which get from the registering the user like its email id  when it login or register
+5. 60-30-10 Rule Application for the ui color--
+--Neutral Base (60%)
+Light Mode: Off-white bg (#FAFAFA)
+Dark Mode: Dark gray (#121212)
+--Secondary Accent (30%)
+Light Mode: Muted blue nav (#3A7BD5)
+Dark Mode: Desaturated teal panels
+--Primary CTA (10%)
+Light Mode: Vibrant orange buttons (#FF6F61)
+Dark Mode: Bright coral links
+6. check the debug console , nothing is working , no chat history, no chat  sending to the provider or geting the response, and the model is not showing when cliking on choose model but in the browser is visble the json of model list but not in app
+check my whole code base and all the code structure of the agentabl , there is added the task and aspater for the ocr, 
+there added the tesserract ocr, easy ocr, paddle ocr, now same i want to add the olm ocr.
+make sure everything should be align perfect just like the other ocr are in code , also the all things in the code is align it should be perfectly in the code base for all the task / adapter , rfdetr ,rtdetr, object, text all task 
+it also be align in the olm ocr feature.
+which i have to add
