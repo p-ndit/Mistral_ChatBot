@@ -1,6 +1,57 @@
+# ── Python ────────────────────────────────────────────────────
+__pycache__/
 *_pycache__
-Backend/venv/
-Backend/.env    
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
 
-#frontend
+# ── Virtual environment ───────────────────────────────────────
+venv/
+.venv/
+env/
+.env/
+Backend/venv/
 Frontend/venv/
+
+# ── Environment variables ─────────────────────────────────────
+.env
+Backend/.env
+.env.local
+.env.*.local
+
+# ── FAISS indexes ─────────────────────────────────────────────
+faiss_index_*/
+*.faiss
+*.pkl
+
+# ── Uploaded files ────────────────────────────────────────────
+uploads/
+*.pdf
+*.docx
+*.doc
+*.txt
+
+# ── IDE & editor ──────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ── Logs ──────────────────────────────────────────────────────
+*.log
+logs/
+
+# ── Node ──────────────────────────────────────────────────────
+node_modules/
+npm-debug.log*
+
+# ── Project-specific ──────────────────────────────────────────
+create.svg
+docs/
